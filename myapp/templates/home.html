@@ -1,0 +1,29 @@
+{% load static %} 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <a href="{% url 'my_aboutus'%}">About</a>
+    <a href="/about">About</a>
+    <h2>This is my homepage</h2>
+    <a href="{% url 'my_contact'%} " class="">Contact</a>
+    <a href="{% url 'my_gallery'%} " class="">Gallery</a>
+    <a href="{% url 'my_services'%} " class="">Services</a>
+    <a href="{% url 'my_aboutus'%} " class="">About Us</a>
+
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus fugiat velit ab dolor quos voluptates deserunt quas, nam ut quidem dolore exercitationem vero dolorem doloribus neque inventore quisquam? Voluptatum, magnam!
+    Voluptatibus, possimus pariatur. Fuga, sequi. Fugit repellat beatae hic voluptatibus ut vero aliquam rerum molestias magnam dolorum minima expedita, praesentium doloribus, laudantium labore. Modi a obcaecati culpa deleniti quisquam unde.
+    Adipisci culpa tenetur tempora voluptate quidem minima autem qui doloremque nemo distinctio labore, ex, praesentium cum obcaecati sit facilis architecto temporibus veritatis quaerat commodi neque nobis. Iste cupiditate impedit animi.
+    Iure beatae quam temporibus dolores ea fuga ipsa corporis, magni cum, nisi exercitationem perspiciatis cupiditate reprehenderit eos. Natus dolorum fugit, dicta quasi nihil, id deserunt hic quo repellat voluptates asperiores.
+    Dolores aperiam magnam modi hic ex obcaecati numquam? Delectus aut molestiae quia exercitationem, in obcaecati ad odio earum debitis? Tempore enim odit itaque quis numquam possimus quisquam doloribus, dolorum eligendi.</p>
+
+    <img src="{% static 'images/sparta1.jpeg' %}" alt="">
+
+    
+</body>
+</html>
